@@ -28,7 +28,3 @@ Minecraft modder, Java developer
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
 
 ---
-
-### GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=NILEG2mc&show_icons=true&theme=dark&hide_border=true)
