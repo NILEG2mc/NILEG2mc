@@ -13,8 +13,8 @@ Minecraft modder, Java developer
 
 ### About Me
 
-- Currently working on: **[Lexi Client]**
-- Platform/Mod loaders: **MCP (Mod Coder Pack)** *(edit as needed)*
+- Currently working on: **Lexi Client**
+- Platform/Mod loaders: **MCP (Mod Coder Pack)** 
 - Languages & Tools: **Java,Blockbench**
 - Check out my YouTube and TikTok for mod showcases, devlogs, and tutorials.
 
