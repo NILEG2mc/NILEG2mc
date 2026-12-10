@@ -31,4 +31,4 @@ Minecraft modder, Java developer
 
 ### GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=dark&hide_border=true)
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=NILEG2mc&show_icons=true&theme=dark&hide_border=true)
